@@ -61,11 +61,9 @@ class PowerTileService : TileService() {
             if (settings.tileOpensPowerMenu) R.string.tile_label_power else R.string.tile_label_lock,
         )
         tile.icon = Icon.createWithResource(this, R.drawable.ic_power_tile)
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
-            tile.subtitle = getString(
-                if (bound) R.string.status_active_title else R.string.status_stopped_title,
-            )
-        }
+        tile.subtitle = getString(
+            if (bound) R.string.status_active_title else R.string.status_stopped_title,
+        )
         tile.state = if (bound) Tile.STATE_ACTIVE else Tile.STATE_INACTIVE
         tile.updateTile()
     }
@@ -83,9 +81,14 @@ class PowerTileService : TileService() {
             )
             startActivityAndCollapse(pendingIntent)
         } else {
-            @Suppress("DEPRECATION")
-            startActivityAndCollapse(intent)
+            openAppLegacy(intent)
         }
+    }
+
+    @android.annotation.SuppressLint("StartActivityAndCollapseDeprecated")
+    @Suppress("DEPRECATION")
+    private fun openAppLegacy(intent: Intent) {
+        startActivityAndCollapse(intent)
     }
 
     companion object {

@@ -58,6 +58,7 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.platform.LocalLocale
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
@@ -343,11 +344,12 @@ private fun LiveStatusHeroCard(
                             .semantics { contentDescription = statusCd },
                     )
                     Column(modifier = Modifier.weight(1f)) {
+                        val platformLocale = LocalLocale.current.platformLocale
                         StatusPillBadge(
                             label = if (isActive) {
-                                stringResource(R.string.status_active_title).uppercase(Locale.getDefault())
+                                stringResource(R.string.status_active_title).uppercase(platformLocale)
                             } else {
-                                stringResource(R.string.status_stopped_title).uppercase(Locale.getDefault())
+                                stringResource(R.string.status_stopped_title).uppercase(platformLocale)
                             },
                             accentColor = accentColor,
                             containerColor = accentContainer,
