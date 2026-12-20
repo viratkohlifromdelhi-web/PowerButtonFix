@@ -1,0 +1,143 @@
+<resources>
+    <string name="app_name">PowerRescue</string>
+    <string name="app_subtitle">Redmi 10 · MIUI 12.5–14</string>
+    <string name="app_offline_badge">100% Offline</string>
+
+    <!-- Accessibility Service -->
+    <string name="accessibility_service_label">PowerRescue Volume Triggers</string>
+    <string name="accessibility_service_description">Intercepts hardware Volume Down / Volume Up presses solely to lock the screen or open the system power menu as a replacement for a broken power button. Never reads screen content, collects data, or uses the internet.</string>
+
+    <!-- Accessibility Prominent Disclosure -->
+    <string name="disclosure_title">Accessibility Permission Notice</string>
+    <string name="disclosure_body">PowerRescue uses Android\'s Accessibility Service API strictly to listen for hardware volume key presses and trigger two global actions: Lock Screen and Power Menu.\n\n• Does NOT read screen text or passwords\n• Does NOT log keystrokes outside volume keys\n• Zero internet permission, zero analytics, zero ads\n\nOn Android 13, if the toggle appears greyed out (\"Restricted setting\"), open App Info → tap ⋮ (top right) → Allow restricted settings.</string>
+    <string name="disclosure_confirm">Open Settings</string>
+    <string name="disclosure_cancel">Not Now</string>
+
+    <!-- Navigation -->
+    <string name="nav_status">Status</string>
+    <string name="nav_triggers">Triggers</string>
+    <string name="nav_setup">MIUI Setup</string>
+
+    <!-- Status Dashboard -->
+    <string name="status_active_title">Active &amp; Ready</string>
+    <string name="status_active_subtitle">Volume triggers are live and bound</string>
+    <string name="status_stopped_title">Service Stopped</string>
+    <string name="status_stopped_subtitle">Enable Accessibility Service to arm volume triggers</string>
+    <string name="status_enabled_not_bound">Enabled in Settings — toggle Off &amp; On if MIUI paused it</string>
+    <string name="action_test_lock">Test Lock Screen</string>
+    <string name="action_test_power_menu">Test Power Menu</string>
+    <string name="action_enable_service">Enable Service</string>
+    <string name="last_trigger_label">Last action</string>
+    <string name="last_trigger_none">No triggers fired yet this session</string>
+    <string name="backup_strip_title">Backup Controls</string>
+    <string name="miui_readiness_title">MIUI Anti-Kill Readiness</string>
+    <string name="miui_readiness_subtitle">%1$d of %2$d safeguards ready</string>
+    <string name="miui_readiness_cta">Open Checklist</string>
+    <string name="fingerprint_note">Uses GLOBAL_ACTION_LOCK_SCREEN — keeps MIUI fingerprint unlock working.</string>
+
+    <!-- Triggers Screen -->
+    <string name="section_volume_triggers">Volume Button Triggers</string>
+    <string name="trigger_double_press_title">Double-Press Volume Down</string>
+    <string name="trigger_double_press_desc">Locks the screen without disabling fingerprint unlock</string>
+    <string name="trigger_double_press_window">Double-press window</string>
+    <string name="trigger_long_press_title">Long-Press Volume Down</string>
+    <string name="trigger_long_press_desc">Opens MIUI\'s native Reboot / Power Off slider</string>
+    <string name="trigger_long_press_duration">Hold duration</string>
+    <string name="trigger_combo_title">Zero-Delay Combo (Vol Up + Down)</string>
+    <string name="trigger_combo_desc">Press both together to lock instantly with zero single-press delay</string>
+    <string name="trigger_haptic_title">Haptic Confirmation</string>
+    <string name="trigger_haptic_desc">Crisp 25 ms vibration when Lock or Power Menu fires</string>
+    <string name="trigger_haptic_test">Test 25 ms</string>
+    <string name="trigger_passthrough_hint">Single short Volume Down presses smoothly adjust active audio via AudioManager.</string>
+
+    <!-- Backup Controls & Floating Pill -->
+    <string name="section_backup_controls">Backup &amp; Always-On Controls</string>
+    <string name="control_tile_title">Quick Settings Tile Mode</string>
+    <string name="control_tile_desc">Choose what tapping PowerRescue in MIUI Control Center does</string>
+    <string name="control_tile_lock">Lock Screen</string>
+    <string name="control_tile_power_menu">Power Menu</string>
+    <string name="control_notif_title">Persistent Notification Bar</string>
+    <string name="control_notif_desc">Silent ongoing bar with Lock &amp; Power Menu buttons (helps stop MIUI kills)</string>
+    <string name="control_pill_title">Floating Power Pill</string>
+    <string name="control_pill_desc">Edge-snapping overlay: tap = Lock, long-press = Power Menu</string>
+    <string name="control_pill_opacity">Pill opacity</string>
+    <string name="control_pill_size">Pill size</string>
+    <string name="control_pill_permission_needed">Overlay permission required</string>
+    <string name="control_pill_grant">Grant</string>
+    <string name="control_pill_preview_label">Live preview</string>
+
+    <!-- Quick Settings Tile -->
+    <string name="tile_label_lock">Lock Screen</string>
+    <string name="tile_label_power">Power Menu</string>
+
+    <!-- Notification -->
+    <string name="notif_channel_name">PowerRescue Controls</string>
+    <string name="notif_channel_desc">Silent ongoing controls to lock the screen or open the power menu</string>
+    <string name="notif_title">PowerRescue Ready</string>
+    <string name="notif_text_active">Tap Lock or Power Menu · Volume triggers active</string>
+    <string name="notif_text_inactive">Service paused · Tap to open PowerRescue</string>
+    <string name="notif_action_lock">Lock</string>
+    <string name="notif_action_power_menu">Power Menu</string>
+
+    <!-- MIUI Setup Checklist -->
+    <string name="setup_header_title">Redmi 10 / MIUI Anti-Kill Guide</string>
+    <string name="setup_header_desc">MIUI 12.5–14 aggressively kills background utilities. Complete these steps so your replacement power button stays responsive.</string>
+    <string name="setup_step_badge_done">Ready</string>
+    <string name="setup_step_badge_action">Action needed</string>
+
+    <string name="checklist_a11y_title">1. Enable Accessibility Service</string>
+    <string name="checklist_a11y_desc">Turn on \"PowerRescue Volume Triggers\" so volume keys can lock and open the power menu globally.</string>
+    <string name="checklist_a11y_action">Open Accessibility</string>
+    <string name="checklist_a11y_note_title">Android 13 \"Restricted setting\" fix</string>
+    <string name="checklist_a11y_note_body">On Android 13, if greyed out (\'Restricted setting\'), open App Info → tap ⋮ (top right) → Allow restricted settings, then return here.</string>
+    <string name="checklist_a11y_open_app_info">Open App Info</string>
+
+    <string name="checklist_autostart_title">2. MIUI Autostart</string>
+    <string name="checklist_autostart_desc">Allow PowerRescue to start automatically after rebooting your Redmi 10 so backup controls return immediately.</string>
+    <string name="checklist_autostart_action">Open Autostart</string>
+
+    <string name="checklist_battery_title">3. Battery Saver: No Restrictions</string>
+    <string name="checklist_battery_desc">Exempt PowerRescue from Doze and set MIUI Battery Saver to \"No restrictions\". Also disable \"Pause app activity if unused\" in App Info.</string>
+    <string name="checklist_battery_action">Set Unrestricted</string>
+
+    <string name="checklist_recents_title">4. Lock App in Recents</string>
+    <string name="checklist_recents_desc">Open the Recents switcher, long-press the PowerRescue card, and tap the padlock icon so \"Clear All\" never kills it.</string>
+    <string name="checklist_recents_mark_done">Mark Done</string>
+    <string name="checklist_recents_done">Locked</string>
+
+    <string name="checklist_wake_title">5. Wake &amp; Anti-Shutdown Safeguards</string>
+    <string name="checklist_wake_desc">Android blocks apps from powering on a fully shut-down phone. On Redmi 10, turn on built-in Double-tap to wake, Raise to wake, and MIUI Scheduled Power On (Settings → Battery → Schedule power on/off) as a safety net.</string>
+    <string name="checklist_wake_display_action">Display / Wake</string>
+    <string name="checklist_wake_battery_action">Battery / Schedule</string>
+
+    <!-- Feedback Messages -->
+    <string name="msg_service_required">Enable PowerRescue in Accessibility Settings first</string>
+    <string name="msg_lock_triggered">Lock screen action sent</string>
+    <string name="msg_power_menu_triggered">Power menu opened</string>
+    <string name="msg_action_failed">Action could not run — check Accessibility Service</string>
+    <string name="msg_settings_fallback">Opened App Info (MIUI screen moved on this version)</string>
+    <string name="msg_notif_permission_denied">Notification permission is required for the persistent bar</string>
+    <string name="msg_overlay_required">Allow \"Display over other apps\" to show the floating pill</string>
+    <string name="msg_mark_checked">Marked complete</string>
+
+    <!-- Trigger Log Labels -->
+    <string name="trigger_src_double_vol">Double-Press Vol Down</string>
+    <string name="trigger_src_long_vol">Long-Press Vol Down</string>
+    <string name="trigger_src_combo_vol">Vol Up + Down Combo</string>
+    <string name="trigger_src_tile">Quick Settings Tile</string>
+    <string name="trigger_src_notification">Notification Bar</string>
+    <string name="trigger_src_pill">Floating Pill</string>
+    <string name="trigger_src_test">Dashboard Test</string>
+    <string name="action_label_lock">Lock Screen</string>
+    <string name="action_label_power_menu">Power Menu</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_status_indicator">Service status indicator</string>
+    <string name="cd_expand_note">Toggle Android 13 restricted settings instructions</string>
+    <string name="cd_check_step">Toggle checklist step completion</string>
+    <string name="cd_floating_pill_preview">Floating power pill preview button</string>
+    <string name="cd_vol_down_icon">Volume down hardware button icon</string>
+    <string name="cd_vol_up_icon">Volume up hardware button icon</string>
+    <string name="cd_power_icon">Power button icon</string>
+    <string name="cd_lock_icon">Lock screen icon</string>
+</resources>

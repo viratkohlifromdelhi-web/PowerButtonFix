@@ -1,0 +1,6 @@
+{
+  "name": "PowerRescue",
+  "description": "Replace a broken hardware power button on Xiaomi / Redmi 10 devices with volume triggers, Quick Settings tile, notification controls, and an edge-snapping floating pill.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
